@@ -1,9 +1,7 @@
 # Testing Ordered Distributions under Local Privacy
 
-[Paper](main.pdf) | [Paper page](https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html) | [DOI](https://doi.org/10.5281/zenodo.25775758)
+[Paper](main.pdf) | [Paper page](https://mltheory.dev/p/private-kolmogorov-smirnov-testing.html) | [DOI](https://doi.org/10.5281/zenodo.25832074)
 
-How much does interaction help a locally private two-sample test for equality of ordered distributions?
+Two unknown distributions on m ordered sites are either equal or differ by a constant on some prefix. With local privacy budget α ≤ 1, we prove that testing requires and suffices with order (log m)^(2/3)/α² users per distribution under interaction, compared to (log m)²/α² with fixed channels. The lower bound permits repeated visits. Four batches of one-bit reports suffice. For every separation 0 < ε ≤ 1/8 the interactive complexity is of order ((log m)^(2/3)+log²(2 min{m,1/ε}))/(αε)². The algorithm recovers a tree of heavy prefixes without their addresses, then selectively decodes digits where mass leaves a dominant branch. For the converse a hidden cut separates two harmonic tails. Privacy limits how much of the cut a protocol can learn, and an exponential tail inequality converts that limit into a bound on how well the protocol can distinguish the two sides. This yields a separation between interactive agnostic refutation and learning of thresholds. At constant accuracy learning requires order (log m)/α² users even with improper output.
 
-Two unknown distributions on m sites are either identical or separated by a fixed positive Kolmogorov–Smirnov distance. At privacy level α ≤ 1, simultaneous channels need order (log m)²/α² users from each law, compared with order (log m)^(2/3)/α² under interaction. Four batches of one-bit reports attain the interactive rate by locating heavy prefixes and selectively recovering parts of their addresses. The lower bound allows repeated visits to users and controls the information revealed about a hidden cut. At constant advantage this also separates interactive refutation from agnostic learning of thresholds.
-
-Keywords: Kolmogorov-Smirnov distance, local differential privacy, closeness testing, sample complexity, agnostic refutation
+Keywords: distribution testing, Kolmogorov distance, two-sample testing, local differential privacy, interactive inference
